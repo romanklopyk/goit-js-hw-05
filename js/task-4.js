@@ -1,4 +1,4 @@
-const getTotalBalanceByGender = (users, gender) => users.reduce((acc, curr) => curr.gender === gender ? acc + curr.balance : acc, 0);
+const getTotalBalanceByGender = (users, gender) => users.filter(user => user.gender === gender).reduce((acc, user) => acc + user.balance,0)
 
 
 const clients = [
